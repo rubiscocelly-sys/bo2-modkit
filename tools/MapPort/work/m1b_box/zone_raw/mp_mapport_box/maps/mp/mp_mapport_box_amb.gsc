@@ -1,0 +1,6 @@
+// DO NOT REMOVE FILE, REQUIRED FOR THE MAP TO LOAD
+
+main()
+{
+
+}

@@ -1,0 +1,241 @@
+{
+ "name": "m16_hk416",
+ "label": "M16 动作 → M27 (HK416)",
+ "description": "MWII M16 first-person animations on the BO2 M27 (hk416_mp): reloads, fast-mag reloads, raise / drop, first raise, fire, sprint, select fire. Grip / grenade launcher variants, ADS, crawl, dive and idle stay stock.",
+ "gun": "hk416",
+ "mw_dump": "work/mw_m16_all.json",
+ "mw_idle": "#39",
+ "prefix": "viewmodel_m16x_hk416_",
+ "weapons_match": "hk416",
+ "anims": [
+  {
+   "name": "reload",
+   "action": "#8",
+   "replaces": [
+    "viewmodel_hk416_reload"
+   ],
+   "notes": "reload"
+  },
+  {
+   "name": "reload_empty",
+   "action": "#10",
+   "replaces": [
+    "viewmodel_hk416_reload_empty"
+   ],
+   "notes": "reload"
+  },
+  {
+   "name": "reload_fast",
+   "action": "#7",
+   "replaces": [
+    "viewmodel_hk416_fastmag",
+    "viewmodel_hk416_fastmag_quick"
+   ],
+   "notes": "reload"
+  },
+  {
+   "name": "reload_empty_fast",
+   "action": "#9",
+   "replaces": [
+    "viewmodel_hk416_fastmag_empty",
+    "viewmodel_hk416_fastmag_empty_quick"
+   ],
+   "notes": "reload"
+  },
+  {
+   "name": "pullout",
+   "action": "#1",
+   "replaces": [
+    "viewmodel_hk416_pullout"
+   ],
+   "blend_start": false,
+   "notes": "scale"
+  },
+  {
+   "name": "putaway",
+   "action": "#4",
+   "replaces": [
+    "viewmodel_hk416_putaway"
+   ],
+   "blend_end": false,
+   "notes": "scale"
+  },
+  {
+   "name": "pullout_quick",
+   "action": "#2",
+   "replaces": [
+    "viewmodel_hk416_pullout_quick"
+   ],
+   "blend_start": false,
+   "notes": "scale"
+  },
+  {
+   "name": "putaway_quick",
+   "action": "#3",
+   "replaces": [
+    "viewmodel_hk416_putaway_quick"
+   ],
+   "blend_end": false,
+   "notes": "scale"
+  },
+  {
+   "name": "first_raise",
+   "action": "#5",
+   "replaces": [
+    "viewmodel_hk416_first_raise"
+   ],
+   "blend_start": false,
+   "notes": "raise"
+  },
+  {
+   "name": "fire",
+   "action": "#37",
+   "replaces": [
+    "viewmodel_hk416_fire"
+   ],
+   "src_fps": 60,
+   "end_blend": 4,
+   "notes": "none"
+  },
+  {
+   "name": "fire_last",
+   "action": "#38",
+   "replaces": [],
+   "src_fps": 60,
+   "end_blend": 4,
+   "notes": "none",
+   "fields": {
+    "lastShotAnim": "viewmodel_hk416_fire"
+   }
+  },
+  {
+   "name": "ads_fire",
+   "action": "#35",
+   "replaces": [
+    "viewmodel_hk416_ads_fire"
+   ],
+   "src_fps": 60,
+   "end_blend": 4,
+   "notes": "none"
+  },
+  {
+   "name": "ads_fire_last",
+   "action": "#36",
+   "replaces": [],
+   "src_fps": 60,
+   "end_blend": 4,
+   "notes": "none",
+   "fields": {
+    "adsLastShotAnim": "viewmodel_hk416_ads_fire"
+   }
+  },
+  {
+   "name": "sprint_in",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#31",
+   "replaces": [
+    "viewmodel_hk416_sprint_in"
+   ],
+   "blend_end": false,
+   "notes": "scale"
+  },
+  {
+   "name": "sprint_loop",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#18",
+   "replaces": [
+    "viewmodel_hk416_sprint_loop"
+   ],
+   "looped": true,
+   "notes": "scale",
+   "times": {
+    "sprintLoopTime": "length"
+   },
+   "frames": 99
+  },
+  {
+   "name": "sprint_out",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#21",
+   "replaces": [
+    "viewmodel_hk416_sprint_out"
+   ],
+   "blend_start": false,
+   "notes": "scale",
+   "frames": 16
+  },
+  {
+   "name": "select_fire_in",
+   "action": "#43",
+   "replaces": [
+    "viewmodel_hk416_select_fire_in"
+   ],
+   "notes": "scale"
+  },
+  {
+   "name": "select_fire_out",
+   "action": "#42",
+   "replaces": [
+    "viewmodel_hk416_select_fire_out"
+   ],
+   "notes": "scale"
+  }
+ ],
+ "reload_times": {
+  "reload": {
+   "time": [
+    "reloadTime"
+   ],
+   "add": [
+    "reloadAddTime"
+   ]
+  },
+  "reload_empty": {
+   "time": [
+    "reloadEmptyTime"
+   ],
+   "add": [
+    "reloadEmptyAddTime"
+   ]
+  },
+  "reload_fast": {
+   "time": [
+    "reloadQuickTime"
+   ],
+   "add": [
+    "reloadQuickAddTime"
+   ]
+  },
+  "reload_empty_fast": {
+   "time": [
+    "reloadQuickEmptyTime"
+   ],
+   "add": [
+    "reloadQuickEmptyAddTime"
+   ]
+  }
+ },
+ "extra_edits": {
+  "attachmentunique": {
+   "au_hk416_dualclip": {
+    "viewModel": "t6_attach_mag_hk416_view",
+    "worldModel": "t6_attach_mag_hk416_world"
+   },
+   "au_hk416_dualclip+gl": {
+    "viewModel": "t6_attach_mag_hk416_view",
+    "worldModel": "t6_attach_mag_hk416_world"
+   },
+   "au_hk416_dualclip+grip": {
+    "viewModel": "t6_attach_mag_hk416_view",
+    "worldModel": "t6_attach_mag_hk416_world"
+   }
+  }
+ },
+ "extra_edits_note": "Fast Mag keeps the normal magazine model (user's choice 2026-11-07: the clamped dual-mag model looked wrong with the MW fast reload)."
+}

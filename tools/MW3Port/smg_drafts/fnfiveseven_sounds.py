@@ -1,0 +1,45 @@
+"""sounds.GUNS['fnfiveseven'] config: MW3 Five-seven (iw5_fnfiveseven_mp) sound bank + notetrack mapping."""
+
+GUNS = {}
+
+GUNS['fnfiveseven'] = dict(
+    bank='mpl_fnfiveseven_mw3.all',
+    limit_count=12,
+    aliases={
+        'wpn_fnfiveseven_mw3_fire_plr': ('wpn_mp7_fire_plr', r'weapons\fn57\weap_fn57_slst_1.wav',
+                                         '', (1.15, 1.25)),
+        'wpn_fnfiveseven_mw3_fire_npc': ('wpn_mp7_fire_npc', r'weapons\fn57\weap_fn57_slmn_1.wav',
+                                         'wpn_mp7_fire_npc_dist', (1.15, 1.25)),
+        'wpn_fnfiveseven_mw3_sil_fire_plr': ('wpn_mp7_silencer_fire_plr',
+                                             r'weapons\colt45\weap_usp45sd_slst_y1.wav', '', (0.75, 0.85)),
+        'wpn_fnfiveseven_mw3_sil_fire_npc': ('wpn_mp7_silencer_fire_npc',
+                                             r'weapons\colt45\weap_usp45sd_slmn_y1.wav', '', (0.75, 0.85)),
+        'wpn_fnfiveseven_mw3_dryfire_plr': ('wpn_mp7_dryfire_plr', r'weapons\weap_dryfire_pistol.wav',
+                                            '', (1.00, 1.00)),
+        'wpn_fnfiveseven_mw3_dryfire_npc': ('wpn_hk416_dryfire_npc', r'weapons\weap_dryfire_pistol.wav',
+                                            '', (0.95, 0.95)),
+        'fly_fnfivesevenmw3_lift': ('fly_mp7_start', r'foley\wpfoly_fn57_reload_lift_v1.wav', '', (1, 1)),
+        'fly_fnfivesevenmw3_clipout': ('fly_mp7_mag_out', r'foley\wpfoly_fn57_reload_clipout_v1.wav', '', (1, 1)),
+        'fly_fnfivesevenmw3_clipin': ('fly_mp7_mag_in', r'foley\wpfoly_fn57_reload_clipin_v1.wav', '', (1, 1)),
+        'fly_fnfivesevenmw3_open': ('fly_mp7_charge', r'foley\wpfoly_fn57_reload_open_v1.wav', '', (1, 1)),
+        'fly_fnfivesevenmw3_chamber': ('fly_mp7_charge', r'foley\wpfoly_fn57_reload_chamber_v1.wav', '', (1, 1)),
+    },
+    weapon={'fireSound': 'wpn_fnfiveseven_mw3_fire_npc',
+            'fireSoundPlayer': 'wpn_fnfiveseven_mw3_fire_plr',
+            'emptyFireSound': 'wpn_fnfiveseven_mw3_dryfire_npc',
+            'emptyFireSoundPlayer': 'wpn_fnfiveseven_mw3_dryfire_plr'},
+    silencer={'fireSound': 'wpn_fnfiveseven_mw3_sil_fire_npc',
+              'fireSoundPlayer': 'wpn_fnfiveseven_mw3_sil_fire_plr'},
+    notes={
+        'weap_fn57_lift_plr': ['sndnt#fly_fnfivesevenmw3_lift'],
+        'weap_fn57_clipout_plr': ['sndnt#fly_fnfivesevenmw3_clipout', 'rmbnt#reload_large'],
+        'weap_fn57_clipin_plr': ['sndnt#fly_fnfivesevenmw3_clipin', 'rmbnt#reload_large'],
+        'weap_fn57_chamber_open_plr': ['sndnt#fly_fnfivesevenmw3_open', 'rmbnt#reload_small'],
+        'weap_fn57_chamber_close_plr': ['sndnt#fly_fnfivesevenmw3_chamber', 'rmbnt#reload_medium'],
+        'melee_knife_stab': [],
+        'viewmodel_small': [],
+        'viewmodel_medium': [],
+        'reload_vm': [],
+        'interruptible': [],
+    },
+)

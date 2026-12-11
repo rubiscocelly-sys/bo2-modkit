@@ -1,0 +1,7 @@
+model                                   thigh_le              thigh_ri               shin_le               shin_ri              uparm_le              uparm_ri            forearm_le            forearm_ri
+c_usa_mp_seal6_assault_fb_          0.27in  0.90          0.35in  0.92          0.12in  1.00          0.09in  1.00          0.18in  0.91          0.27in  0.84          0.08in  0.97          0.10in  0.97
+c_char_a_fb_lod0.gltf               0.29in  0.95          0.26in  0.98          0.09in  0.98          0.09in  0.97          0.11in  0.95          0.02in  0.99          0.07in  0.98          0.12in  0.98
+c_char_b_fb_lod0.gltf               0.50in  0.81          0.53in  0.83          0.00in  1.00          0.08in  1.00          0.36in  0.83          0.44in  0.77          0.04in  0.98          0.07in  0.99
+c_char_b_jf_fb_lod0.gltf            0.40in  0.91          0.26in  0.93          0.00in  1.00          0.08in  1.00          0.04in  0.98          0.04in  1.00          0.04in  0.97          0.07in  0.98
+c_char_c_fb_lod0.gltf               0.61in  0.83          0.55in  0.85          0.01in  1.00          0.01in  1.00          0.27in  0.91          0.58in  0.87          0.03in  0.99          0.01in  1.00
+c_char_c_jf_fb_lod0.gltf            0.36in  0.93          0.16in  0.94          0.01in  1.00          0.01in  1.00          0.03in  0.99          0.03in  1.00          0.04in  0.97          0.02in  0.98

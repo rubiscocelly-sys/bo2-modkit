@@ -1,0 +1,114 @@
+{
+  "pmx": "./your_character/model.pmx",
+  "name": "example_longhair",
+  "label": "示例长发 PMX 角色（SEALS 突击兵）",
+  "factions": [
+    "seals"
+  ],
+  "classes": [
+    "assault"
+  ],
+  "parts": "0,1,2,3;4,5",
+  "exclude": [
+    6
+  ],
+  "scale": 3.2,
+  "tex": 1024,
+  "lods": "0.35,0.15,0.06",
+  "lod_keep": {
+    "hair01": [
+      1.0,
+      0.7,
+      0.5
+    ],
+    "eye01": [
+      1.0,
+      1.0,
+      0.8
+    ]
+  },
+  "torso_depth": 1.2,
+  "arm_thick": 1.15,
+  "skeleton": {
+    "shoulder": 0.6,
+    "hip": 0.5,
+    "neck": 1.0,
+    "spine": 1.0
+  },
+  "long_hair": "head",
+  "head_bones": [
+    "hair_acc_"
+  ],
+  "bone_rules": [
+    {
+      "match": "back_ribbon_\\d+",
+      "skin": "back_mid",
+      "place": "back_mid"
+    }
+  ],
+  "joint_fix": true,
+  "prune_face": true,
+  "face_rig": {
+    "lid_depth": 1.4,
+    "lid_gain": 1.0
+  },
+  "face_anims": true,
+  "wrap": [
+    {
+      "cloth": [
+        "skirt_outer"
+      ],
+      "body": [
+        "body01"
+      ],
+      "near": 1.5,
+      "far": 3.5,
+      "keep": [
+        "back_mid"
+      ]
+    },
+    {
+      "cloth": [
+        "skirt_inner"
+      ],
+      "body": [
+        "body01",
+        "skirt_outer"
+      ],
+      "near": 2.0,
+      "far": 4.0
+    }
+  ],
+  "foot_lift": 0.0,
+  "materials": {
+    "body01": {
+      "kind": "skin",
+      "normal": "textures/body01_n.png"
+    },
+    "face01": {
+      "kind": "skin",
+      "normal": ""
+    },
+    "eye01": {
+      "kind": "eye",
+      "normal": ""
+    },
+    "hair01": {
+      "kind": "hair",
+      "normal": "textures/hair01_n.png",
+      "two_sided": true
+    },
+    "skirt_outer": {
+      "kind": "cloth",
+      "normal": "textures/cloth_n.png",
+      "ilm": "textures/cloth_ilm.png",
+      "two_sided": true
+    },
+    "skirt_inner": {
+      "kind": "cloth",
+      "alpha": "blend",
+      "two_sided": true
+    }
+  },
+  "chains": []
+}

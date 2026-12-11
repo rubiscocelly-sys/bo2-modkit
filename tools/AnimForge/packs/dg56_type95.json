@@ -1,0 +1,515 @@
+{
+ "name": "dg56_type95",
+ "label": "DG-56 动作 → Type 25",
+ "description": "MWIII DG-56 (qbravo97) first-person animations on the BO2 Type 25 (type95_mp): reloads, fast-mag reloads, raise / drop, first raise, fire, sprint (MWIII RPK sprint set from the source pack), select fire. Grip / grenade launcher variants, ADS, crawl, dive and idle stay stock.",
+ "gun": "type95",
+ "mw_dump": "work/mw_dg56_all.json",
+ "mw_idle": "#42",
+ "prefix": "viewmodel_dg56x_type95_",
+ "weapons_match": "type95",
+ "source": {
+  "src_bolt": null,
+  "src_handle": "j_charging_handle",
+  "src_handle_pt": [
+   -7.36,
+   0.0,
+   1.87
+  ],
+  "src_mag_center": [
+   -1.04,
+   0.0,
+   0.21
+  ],
+  "mag_hands": [
+   "le",
+   "ri"
+  ],
+  "handle_scale": 0.906,
+  "handle_hold_open": true,
+  "handle_follow": true,
+  "gun_shift": [
+   7.7,
+   0.0,
+   -0.2
+  ],
+  "src_mag_axis": [
+   [
+    -1.22,
+    0.0,
+    3.59
+   ],
+   [
+    -0.85,
+    0.0,
+    -3.17
+   ]
+  ],
+  "src_mag_profile": [
+   [
+    0.278,
+    -1.47,
+    1.075
+   ],
+   [
+    0.775,
+    -1.448,
+    1.101
+   ],
+   [
+    1.273,
+    -1.419,
+    1.129
+   ],
+   [
+    1.77,
+    -1.394,
+    1.148
+   ],
+   [
+    2.268,
+    -1.372,
+    1.158
+   ],
+   [
+    2.766,
+    -1.367,
+    1.158
+   ],
+   [
+    3.263,
+    -1.391,
+    1.152
+   ],
+   [
+    3.761,
+    -1.428,
+    1.133
+   ],
+   [
+    4.258,
+    -1.481,
+    1.1
+   ],
+   [
+    4.756,
+    -1.549,
+    1.053
+   ],
+   [
+    5.253,
+    -1.635,
+    0.993
+   ],
+   [
+    5.751,
+    -1.736,
+    0.919
+   ],
+   [
+    6.249,
+    -1.828,
+    0.832
+   ],
+   [
+    6.746,
+    -1.278,
+    0.731
+   ]
+  ]
+ },
+ "source_note": "DG-56 rig (cm, j_gun under j_wrist_ri): no bolt bone, charging handle j_charging_handle (knob on top under the carry handle, travel 3.61 in on fire, 4.05 in on the empty-reload pull, held open 3.13 in when empty); mags j_mag1 / j_mag2 (root at mid-magazine). The right hand swaps the mag, the left hand holds the gun and pulls the handle. gun_shift = mean of the grip / handguard / mag-centre / knob offsets DG-56 -> Type 25 (right-hand-grip aligned, the Type 25 knob sits ~1 in higher and the carry handle ~1.8 in higher). Mag axis = top / bottom centre of the DG-56 mag in j_mag1-local space (STANAG, 6.8 in, ~3 deg lean); the Type 25 mag is 8.5 in and leans 18 deg, front-back 3.3 vs 2.5 in -> mag_depth_scale 1.31.",
+ "anims": [
+  {
+   "name": "reload",
+   "action": "#8",
+   "replaces": [
+    "viewmodel_type95_ar_reload"
+   ],
+   "notes": "reload",
+   "opts": {
+    "palm_on_base": {
+     "t_from": 5.0,
+     "t_ramp": 1.0,
+     "near": 4.0,
+     "far": 6.5,
+     "yaw": 30.0,
+     "gap": 0.05
+    }
+   }
+  },
+  {
+   "name": "reload_empty",
+   "action": "#10",
+   "replaces": [
+    "viewmodel_type95_ar_reload_empty"
+   ],
+   "notes": "reload",
+   "opts": {
+    "palm_on_base": {
+     "t_from": 5.0,
+     "t_ramp": 1.0,
+     "near": 4.0,
+     "far": 6.5,
+     "yaw": 30.0,
+     "gap": 0.05
+    }
+   }
+  },
+  {
+   "name": "reload_fast",
+   "action": "#7",
+   "replaces": [
+    "viewmodel_type95_ar_fastmag",
+    "viewmodel_type95_ar_fastmag_quick"
+   ],
+   "notes": "reload",
+   "opts": {
+    "carry_push": {
+     "torso": [
+      0.0,
+      0.8,
+      -3.0
+     ],
+     "from": 0.3,
+     "ramp": 2.0
+    }
+   }
+  },
+  {
+   "name": "reload_empty_fast",
+   "action": "#9",
+   "replaces": [
+    "viewmodel_type95_ar_fastmag_empty",
+    "viewmodel_type95_ar_fastmag_empty_quick"
+   ],
+   "notes": "reload",
+   "opts": {
+    "carry_push": {
+     "torso": [
+      0.0,
+      0.8,
+      -3.0
+     ],
+     "from": 0.3,
+     "ramp": 2.0
+    }
+   }
+  },
+  {
+   "name": "pullout",
+   "action": "#1",
+   "replaces": [
+    "viewmodel_type95_ar_pullout"
+   ],
+   "blend_start": false,
+   "notes": "scale"
+  },
+  {
+   "name": "putaway",
+   "action": "#4",
+   "replaces": [
+    "viewmodel_type95_ar_putaway"
+   ],
+   "blend_end": false,
+   "notes": "scale"
+  },
+  {
+   "name": "pullout_quick",
+   "action": "#2",
+   "replaces": [
+    "viewmodel_type95_ar_pullout_quick"
+   ],
+   "blend_start": false,
+   "notes": "scale"
+  },
+  {
+   "name": "putaway_quick",
+   "action": "#3",
+   "replaces": [
+    "viewmodel_type95_ar_putaway_quick"
+   ],
+   "blend_end": false,
+   "notes": "scale"
+  },
+  {
+   "name": "first_raise",
+   "action": "#5",
+   "replaces": [
+    "viewmodel_type95_ar_first_raise"
+   ],
+   "blend_start": false,
+   "notes": "raise",
+   "times": {
+    "firstRaiseTime": "length"
+   }
+  },
+  {
+   "name": "fire",
+   "action": "#38",
+   "replaces": [
+    "viewmodel_type95_ar_fire"
+   ],
+   "src_fps": 60,
+   "end_blend": 4,
+   "notes": "none",
+   "opts": {
+    "handle_blend": false
+   }
+  },
+  {
+   "name": "fire_last",
+   "action": "#39",
+   "replaces": [],
+   "src_fps": 60,
+   "end_blend": 4,
+   "notes": "none",
+   "opts": {
+    "handle_blend": false
+   },
+   "fields": {
+    "lastShotAnim": "viewmodel_type95_ar_fire"
+   }
+  },
+  {
+   "name": "ads_fire",
+   "action": "#36",
+   "replaces": [
+    "viewmodel_type95_ar_ads_fire"
+   ],
+   "src_fps": 60,
+   "end_blend": 4,
+   "notes": "none",
+   "opts": {
+    "handle_blend": false
+   }
+  },
+  {
+   "name": "sprint_in",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#32",
+   "replaces": [
+    "viewmodel_type95_ar_sprint_in"
+   ],
+   "blend_end": false,
+   "notes": "scale"
+  },
+  {
+   "name": "sprint_loop",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#19",
+   "replaces": [
+    "viewmodel_type95_ar_sprint_loop"
+   ],
+   "looped": true,
+   "notes": "scale",
+   "times": {
+    "sprintLoopTime": "length"
+   },
+   "frames": 100
+  },
+  {
+   "name": "sprint_out",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#22",
+   "replaces": [
+    "viewmodel_type95_ar_sprint_out"
+   ],
+   "blend_start": false,
+   "notes": "scale",
+   "frames": 16
+  },
+  {
+   "name": "select_fire_in",
+   "action": "#48",
+   "replaces": [
+    "viewmodel_type95_ar_select_fire_in"
+   ],
+   "notes": "scale"
+  },
+  {
+   "name": "gl_sprint_in",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#32",
+   "replaces": [
+    "viewmodel_type95_ar_gl_sprint_in"
+   ],
+   "blend_end": false,
+   "notes": "scale",
+   "gun": "type95_gl"
+  },
+  {
+   "name": "gl_sprint_loop",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#19",
+   "replaces": [
+    "viewmodel_type95_ar_gl_sprint_loop"
+   ],
+   "looped": true,
+   "notes": "scale",
+   "frames": 100,
+   "gun": "type95_gl"
+  },
+  {
+   "name": "gl_sprint_out",
+   "opts": {
+    "gun_move_scale": 0.66
+   },
+   "action": "#22",
+   "replaces": [
+    "viewmodel_type95_ar_gl_sprint_out"
+   ],
+   "blend_start": false,
+   "notes": "scale",
+   "frames": 16,
+   "gun": "type95_gl"
+  },
+  {
+   "name": "gl_reload",
+   "action": "#8",
+   "replaces": [
+    "viewmodel_type95_ar_gl_reload"
+   ],
+   "notes": "reload",
+   "opts": {
+    "palm_on_base": {
+     "t_from": 5.0,
+     "t_ramp": 1.0,
+     "near": 4.0,
+     "far": 6.5,
+     "yaw": 30.0,
+     "gap": 0.05
+    }
+   },
+   "gun": "type95_gl"
+  },
+  {
+   "name": "gl_reload_empty",
+   "action": "#10",
+   "replaces": [
+    "viewmodel_type95_ar_gl_reload_empty"
+   ],
+   "notes": "reload",
+   "opts": {
+    "palm_on_base": {
+     "t_from": 5.0,
+     "t_ramp": 1.0,
+     "near": 4.0,
+     "far": 6.5,
+     "yaw": 30.0,
+     "gap": 0.05
+    }
+   },
+   "gun": "type95_gl"
+  },
+  {
+   "name": "gl_reload_fast",
+   "action": "#7",
+   "replaces": [
+    "viewmodel_type95_ar_gl_fastmag",
+    "viewmodel_type95_ar_gl_fastmag_quick"
+   ],
+   "notes": "reload",
+   "opts": {
+    "carry_push": {
+     "torso": [
+      0.0,
+      0.8,
+      -3.0
+     ],
+     "from": 0.3,
+     "ramp": 2.0
+    }
+   },
+   "gun": "type95_gl"
+  },
+  {
+   "name": "gl_reload_empty_fast",
+   "action": "#9",
+   "replaces": [
+    "viewmodel_type95_ar_gl_fastmag_empty",
+    "viewmodel_type95_ar_gl_fastmag_empty_quick"
+   ],
+   "notes": "reload",
+   "opts": {
+    "carry_push": {
+     "torso": [
+      0.0,
+      0.8,
+      -3.0
+     ],
+     "from": 0.3,
+     "ramp": 2.0
+    }
+   },
+   "gun": "type95_gl"
+  }
+ ],
+ "anims_note": "Type 25 has no select_fire_out (au_type95_sf uses select_fire_in for both). ADS last shot: the DG-56 blend's action is 2 frames -> adsLastShotAnim keeps pointing at the (replaced) ads_fire. Sprint settings as m16_hk416 (loop slowed to 2/3; out anim 0.5 s but sprintOutTime stays stock 0.2 s = the user's 2026-11-08 choice for m16_hk416: stock sprint-to-fire delay, the end of the sprint-out is cut). Fast reloads: carry_push moves the left hand + mag 3 in down / 0.8 in left, from 0.3 in out of the well, full at 2.3 in (tag_torso space) while the mag is away from the well (user 2026-11-14: hand peeked in at the screen edge). Normal / empty reloads: palm_on_base = while the source right palm is at the lower end of the mag (pushing it home) the BO2 right palm is put flat on the Type 25 base plate (palm up, fingers 30 deg towards the front-left); the source only touched the base with the fingertips and the bigger BO2 hand either sank into the thicker mag or floated below it (user 2026-11-14). First raise (user 2026-11-14 after testing: too fast, play 40% slower): raise anims are scaled to their time field (stock lengths are 1.2-4x the times; the stock Type 25 reload mag_in notetrack at 63/90 frames x 2.375 s = reloadAddTime 1.66), so firstRaiseTime = anim length 1.667 s (was stock 1.0 -> the 1.67 s anim played at 1.67x). The grip combos keep their stock grip first raise at 1.0 s (their firstRaiseTime 0 would inherit the weapon value). Grenade launcher (rifle mode, au_type95_gl, 2026-11-14 user request): gl_sprint_in / loop / out = the same DG-56 sprint actions and settings retargeted onto the type95_gl rig variant (stock GL idle as reference: left hand on the M320 grip). The loop has the same length as the plain one, so the shared weapon field sprintLoopTime (3.3 s) fits both. GL grenade mode (gl_type95_mp, gl_grenade_*) stays stock. GL reloads (2026-11-14 user request): gl_reload / gl_reload_empty (au_type95_gl) and gl_reload_fast / gl_reload_empty_fast (au_type95_dualclip+gl: gl_fastmag[_quick], gl_fastmag_empty[_quick]) = the plain reload actions and options on the type95_gl rig; same lengths, so the weapon-level reload*Time / reload*AddTime fit both.",
+ "reload_times": {
+  "reload": {
+   "time": [
+    "reloadTime"
+   ],
+   "add": [
+    "reloadAddTime"
+   ]
+  },
+  "reload_empty": {
+   "time": [
+    "reloadEmptyTime"
+   ],
+   "add": [
+    "reloadEmptyAddTime"
+   ]
+  },
+  "reload_fast": {
+   "time": [
+    "reloadQuickTime"
+   ],
+   "add": [
+    "reloadQuickAddTime"
+   ]
+  },
+  "reload_empty_fast": {
+   "time": [
+    "reloadQuickEmptyTime"
+   ],
+   "add": [
+    "reloadQuickEmptyAddTime"
+   ]
+  }
+ },
+ "extra_edits": {
+  "attachmentunique": {
+   "au_type95_dualclip": {
+    "viewModel": "t6_attach_mag_type95_view",
+    "worldModel": "t6_attach_mag_type95_world"
+   },
+   "au_type95_dualclip+gl": {
+    "viewModel": "t6_attach_mag_type95_view",
+    "worldModel": "t6_attach_mag_type95_world"
+   },
+   "au_type95_dualclip+grip": {
+    "viewModel": "t6_attach_mag_type95_view",
+    "worldModel": "t6_attach_mag_type95_world"
+   },
+   "au_type95_grip": {
+    "firstRaiseTime": "1"
+   },
+   "au_type95_grip+sf": {
+    "firstRaiseTime": "1"
+   }
+  }
+ },
+ "extra_edits_note": "Fast Mag keeps the normal magazine model (same choice as m16_hk416)."
+}

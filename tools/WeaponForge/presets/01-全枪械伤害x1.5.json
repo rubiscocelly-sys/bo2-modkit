@@ -1,0 +1,4 @@
+{ "name": "全枪械伤害 ×1.5", "description": "所有枪械的各段伤害（含最远段）乘以 1.5，射程不变。", "rules": [
+ {"scope":"guns","key":"damage","op":"mul","value":"1.5"}, {"scope":"guns","key":"damage2","op":"mul","value":"1.5"},
+ {"scope":"guns","key":"damage3","op":"mul","value":"1.5"}, {"scope":"guns","key":"damage4","op":"mul","value":"1.5"},
+ {"scope":"guns","key":"damage5","op":"mul","value":"1.5"}, {"scope":"guns","key":"minDamage","op":"mul","value":"1.5"} ] }

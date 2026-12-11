@@ -1,0 +1,13 @@
+将 mp_mainmenubg 合并进 mp_weaponforge 的操作步骤（备忘）
+======================================================
+1. 确认已构建并安装独立 mod：<BO2_GAME>\storage\t6\mods\mp_mainmenubg（含 mod.ff + mod.iwd，
+   只有 2 个资产：image menu_mp_soldiers + material menu_mp_soldiers，images/menu_mp_soldiers.iwi）。
+2. 在 tools/WeaponForge/profile.json 的 "merge_mods" 列表中添加 "mp_mainmenubg"
+   （做法同 tools/PrestigeClear/merge_into_wf.py：core.load_profile() -> append -> core.save_profile()），
+   然后按常规流程构建并安装 mp_weaponforge。
+3. 验收：
+   - 用 OAT Unlinker --list 检查新的 mp_weaponforge\mod.ff，确认存在 image,menu_mp_soldiers 与 material,menu_mp_soldiers；
+   - 确认新的 mod.iwd 里包含 images/menu_mp_soldiers.iwi（2048 RGBA 版约 16 MB）；
+   - 构建日志中无「要合并的 mod 不存在」之类的跳过提示。
+4. 注意：替换 mp_weaponforge\mod.ff 前必须完全关闭游戏与 Plutonium 进程；不要删除整个 mod 文件夹（里面存有 mpStats / mpClassSets）。
+详见 tools/MainMenuBG/README.md。

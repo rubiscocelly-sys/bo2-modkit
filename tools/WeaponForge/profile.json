@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pack_mode": "full",
+  "sync_locations": false,
+  "dual_sync": true,
+  "unlimited_sprint": false,
+  "unlimited_sprint_bots": false,
+  "scav_gl_ammo": false,
+  "scav_drop_explosive": false,
+  "fast_mag_ext_clip": false,
+  "dw_attach_compat": false,
+  "dw_attach_variant": false,
+  "grip_buff_10x": false,
+  "weapons": {},
+  "merge_mods": [],
+  "characters": [],
+  "animpacks": [],
+  "card": {
+    "on": false,
+    "image": "",
+    "mirror": false,
+    "valign": 0.5,
+    "size": [
+      512,
+      128
+    ],
+    "source": ""
+  },
+  "emblem": {
+    "on": false,
+    "image": "",
+    "colors": 8,
+    "slots": "gear",
+    "source": ""
+  },
+  "scope_ring": {
+    "on": false,
+    "size": 0.98,
+    "thick": 0.006
+  }
+}

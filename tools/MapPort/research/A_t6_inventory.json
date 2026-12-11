@@ -1,0 +1,727 @@
+{
+  "mp_nuketown_2020": {
+    "fastfile": "zone/all/mp_nuketown_2020.ff",
+    "fastfile_bytes": 38472064,
+    "ipak": "zone/all/mp_nuketown_2020.ipak",
+    "ipak_bytes": 165543936,
+    "total_assets": 2972,
+    "asset_counts": {
+      "clipmap": 1,
+      "comworld": 1,
+      "destructibledef": 9,
+      "footsteptable": 7,
+      "fx": 155,
+      "fximpacttable": 1,
+      "gameworldmp": 1,
+      "gfxworld": 1,
+      "glasses": 1,
+      "image": 1231,
+      "keyvaluepairs": 1,
+      "lightdef": 2,
+      "mapents": 1,
+      "material": 897,
+      "physconstraints": 7,
+      "physpreset": 21,
+      "rawfile": 3,
+      "script": 14,
+      "skinnedverts": 1,
+      "soundbank": 1,
+      "stringtable": 1,
+      "techniqueset": 161,
+      "weapon": 1,
+      "xanim": 9,
+      "xmodel": 444
+    },
+    "bsp_core_assets": [
+      {
+        "type": "keyvaluepairs",
+        "name": "mp_nuketown_2020"
+      },
+      {
+        "type": "skinnedverts",
+        "name": "skinnedverts"
+      },
+      {
+        "type": "comworld",
+        "name": "maps/mp/mp_nuketown_2020.d3dbsp"
+      },
+      {
+        "type": "lightdef",
+        "name": "lava_lamp_gobo"
+      },
+      {
+        "type": "lightdef",
+        "name": "white_light"
+      },
+      {
+        "type": "gfxworld",
+        "name": "maps/mp/mp_nuketown_2020.d3dbsp"
+      },
+      {
+        "type": "gameworldmp",
+        "name": "maps/mp/mp_nuketown_2020.d3dbsp"
+      },
+      {
+        "type": "glasses",
+        "name": "glasses(n=2)"
+      },
+      {
+        "type": "mapents",
+        "name": "maps/mp/mp_nuketown_2020.d3dbsp"
+      },
+      {
+        "type": "clipmap",
+        "name": "maps/mp/mp_nuketown_2020.d3dbsp"
+      }
+    ],
+    "bsp_not_dumped_by_oat_0_34_1": [
+      "clipmap",
+      "comworld",
+      "gfxworld",
+      "gameworldmp",
+      "glasses",
+      "skinnedverts",
+      "keyvaluepairs"
+    ],
+    "bsp_dump_files": [
+      {
+        "asset_type": "mapents",
+        "path": "maps/mp/mp_nuketown_2020.d3dbsp.ents",
+        "format": "text",
+        "bytes": 177970
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/lava_lamp_gobo",
+        "format": "binary",
+        "bytes": 24
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/white_light",
+        "format": "binary",
+        "bytes": 13
+      },
+      {
+        "asset_type": "rawfile",
+        "path": "mp_nuketown_2020",
+        "format": "empty_or_raw",
+        "bytes": 0
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_lightmap0_secondary.dds",
+        "format": "dds",
+        "bytes": 6291584
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_lightmap1_secondary.dds",
+        "format": "dds",
+        "bytes": 3145856
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe0.dds",
+        "format": "dds",
+        "bytes": 416
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe1.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe10.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe11.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe12.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe13.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe14.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe15.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe16.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe17.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe18.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe19.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe2.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe20.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe21.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe22.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe23.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe24.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe3.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe4.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe5.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe6.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe7.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe8.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe9.dds",
+        "format": "dds",
+        "bytes": 131360
+      }
+    ],
+    "mapents_entity_total": 1276,
+    "mapents_classname_counts": {
+      "node_pathnode": 304,
+      "script_struct": 163,
+      "script_model": 147,
+      "script_brushmodel": 100,
+      "script_origin": 79,
+      "trigger_multiple": 62,
+      "info_vehicle_node": 40,
+      "mp_tdm_spawn": 34,
+      "mp_dm_spawn": 32,
+      "info_vehicle_node_rotate": 21,
+      "node_negotiation_begin": 19,
+      "node_negotiation_end": 19,
+      "mp_dom_spawn": 13,
+      "mp_dom_spawn_flag_a": 13,
+      "mp_ctf_spawn_allies": 11,
+      "mp_ctf_spawn_axis": 11,
+      "mp_dem_spawn_attacker": 11,
+      "mp_dem_spawn_defender": 11,
+      "mp_dom_spawn_flag_c": 11,
+      "trigger_use_touch": 11,
+      "mp_ctf_spawn_allies_start": 9,
+      "mp_ctf_spawn_axis_start": 9,
+      "mp_dem_spawn_attackerOT_start": 9,
+      "mp_dem_spawn_attacker_start": 9,
+      "mp_dem_spawn_defenderOT_start": 9,
+      "mp_dem_spawn_defender_start": 9,
+      "mp_dom_spawn_allies_start": 9,
+      "mp_dom_spawn_axis_start": 9,
+      "mp_sd_spawn_attacker": 9,
+      "mp_sd_spawn_defender": 9,
+      "mp_tdm_spawn_allies_start": 9,
+      "mp_tdm_spawn_axis_start": 9,
+      "mp_tdm_spawn_team1_start": 6,
+      "mp_tdm_spawn_team2_start": 6,
+      "mp_tdm_spawn_team3_start": 6,
+      "mp_tdm_spawn_team4_start": 6,
+      "mp_tdm_spawn_team5_start": 6,
+      "mp_tdm_spawn_team6_start": 6,
+      "trigger_radius": 6,
+      "occlusion_override": 4,
+      "trigger_hurt": 3,
+      "glass": 2,
+      "actor_enemy_dog_mp": 1,
+      "heli_height_lock": 1,
+      "info_player_start": 1,
+      "mp_global_intermission": 1,
+      "worldspawn": 1
+    }
+  },
+  "zm_transit_nacht": {
+    "fastfile": "_modtools/MapPort/work/nacht/zm_transit.ff",
+    "fastfile_bytes": 187411584,
+    "ipak": null,
+    "total_assets": 8542,
+    "asset_counts": {
+      "attachment": 15,
+      "attachmentunique": 66,
+      "camo": 37,
+      "clipmap": 1,
+      "comworld": 1,
+      "footstepfxtable": 1,
+      "footsteptable": 6,
+      "fx": 165,
+      "gameworldmp": 1,
+      "gfxworld": 1,
+      "image": 2511,
+      "keyvaluepairs": 1,
+      "lightdef": 8,
+      "localize": 78,
+      "mapents": 1,
+      "material": 2376,
+      "physpreset": 7,
+      "rawfile": 90,
+      "script": 2,
+      "skinnedverts": 1,
+      "soundbank": 3,
+      "stringtable": 1,
+      "techniqueset": 216,
+      "tracer": 9,
+      "vehicle": 1,
+      "weapon": 135,
+      "xanim": 1843,
+      "xglobals": 1,
+      "xmodel": 959,
+      "zbarrier": 5
+    },
+    "bsp_core_assets": [
+      {
+        "type": "skinnedverts",
+        "name": "skinnedverts"
+      },
+      {
+        "type": "xglobals",
+        "name": "xGlobalsSingleton"
+      },
+      {
+        "type": "lightdef",
+        "name": "mrt"
+      },
+      {
+        "type": "comworld",
+        "name": "maps/mp/zm_transit.d3dbsp"
+      },
+      {
+        "type": "lightdef",
+        "name": "gobo_bowling"
+      },
+      {
+        "type": "lightdef",
+        "name": "gobo_ceiling_hole_02"
+      },
+      {
+        "type": "lightdef",
+        "name": "gobo_container_grate"
+      },
+      {
+        "type": "lightdef",
+        "name": "gobo_ies_flour_rec_can"
+      },
+      {
+        "type": "lightdef",
+        "name": "gobo_soct_headlight"
+      },
+      {
+        "type": "lightdef",
+        "name": "white_light"
+      },
+      {
+        "type": "lightdef",
+        "name": "white_light_cube"
+      },
+      {
+        "type": "gfxworld",
+        "name": "maps/mp/zm_transit.d3dbsp"
+      },
+      {
+        "type": "gameworldmp",
+        "name": "maps/mp/zm_transit.d3dbsp"
+      },
+      {
+        "type": "mapents",
+        "name": "maps/mp/zm_transit.d3dbsp"
+      },
+      {
+        "type": "clipmap",
+        "name": "maps/mp/zm_transit.d3dbsp"
+      },
+      {
+        "type": "keyvaluepairs",
+        "name": "zm_transit"
+      }
+    ],
+    "bsp_not_dumped_by_oat_0_34_1": [
+      "clipmap",
+      "comworld",
+      "gfxworld",
+      "gameworldmp",
+      "xglobals",
+      "skinnedverts",
+      "keyvaluepairs"
+    ],
+    "bsp_dump_files": [
+      {
+        "asset_type": "mapents",
+        "path": "maps/mp/zm_transit.d3dbsp.ents",
+        "format": "text",
+        "bytes": 122812
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/gobo_bowling",
+        "format": "binary",
+        "bytes": 9
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/gobo_ceiling_hole_02",
+        "format": "binary",
+        "bytes": 22
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/gobo_container_grate",
+        "format": "binary",
+        "bytes": 17
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/gobo_ies_flour_rec_can",
+        "format": "binary",
+        "bytes": 24
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/gobo_soct_headlight",
+        "format": "binary",
+        "bytes": 21
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/mrt",
+        "format": "binary",
+        "bytes": 5
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/white_light",
+        "format": "binary",
+        "bytes": 13
+      },
+      {
+        "asset_type": "lightdef",
+        "path": "lights/white_light_cube",
+        "format": "binary",
+        "bytes": 16
+      },
+      {
+        "asset_type": "rawfile",
+        "path": "zm_transit",
+        "format": "empty_or_raw",
+        "bytes": 0
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_lightmap0_secondary.dds",
+        "format": "dds",
+        "bytes": 12583040
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_lightmap1_secondary.dds",
+        "format": "dds",
+        "bytes": 6291584
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_nacht_lightmap.dds",
+        "format": "dds",
+        "bytes": 25165952
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe0.dds",
+        "format": "dds",
+        "bytes": 416
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe1.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe10.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe11.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe12.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe13.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe14.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe15.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe16.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe17.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe18.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe19.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe2.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe20.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe21.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe22.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe23.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe24.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe25.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe26.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe27.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe28.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe29.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe3.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe30.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe31.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe4.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe5.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe6.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe7.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe8.dds",
+        "format": "dds",
+        "bytes": 131360
+      },
+      {
+        "asset_type": "image",
+        "path": "images/_reflection_probe9.dds",
+        "format": "dds",
+        "bytes": 131360
+      }
+    ],
+    "mapents_entity_total": 1192,
+    "mapents_classname_counts": {
+      "node_pathnode": 998,
+      "script_struct": 74,
+      "script_model": 47,
+      "info_volume": 15,
+      "node_negotiation_begin": 12,
+      "node_negotiation_end": 12,
+      "zbarrier_zmcore_BasicWoodBarrier": 12,
+      "trigger_use": 9,
+      "trigger_use_touch": 4,
+      "script_brushmodel": 3,
+      "trigger_damage": 3,
+      "mp_global_intermission": 1,
+      "worldspawn": 1,
+      "zbarrier_zmcore_MagicBox": 1
+    }
+  }
+}

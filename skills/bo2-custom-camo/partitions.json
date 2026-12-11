@@ -1,0 +1,3108 @@
+{
+ "_about": "A/B partitions of the black-gold camo (mp_blackgold v1.1), accepted in game by the user on 2026-11-16. Reuse these as-is for every future two-layer (A/B) camo: A -> camo layer 0, B -> camo layer 1, camo material suffix = position inside the layer, useColorMap forced false. Base material names are full asset names. Sights with an empty B list only have an A layer. \"entry\" is the complete camoMaterials entry as shipped (layer constants, flags, overrides); its camoMaterial names are written \"{A}<suffix>\" / \"{B}<suffix>\": substitute your own two material family names (e.g. mc/mtl_weapon_camo_x and mc/mtl_weapon_camo_x_alt). Layer 0 shaderConsts[0:2] = 3.0 is the tiling of a 512 px patterned A map; set it to 10 for a 128 px plain map.",
+ "guns": {
+  "camo_870mcs": {
+   "A": [
+    "mc/mtl_t6_wpn_shotty_870mcs_camo3",
+    "mc/mtl_t6_wpn_shotty_870mcs",
+    "mc/mtl_t6_wpn_shotgun_shells",
+    "mc/mtl_t6_wpn_shotgun_shells_red"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_shotty_870mcs_camo1",
+    "mc/mtl_t6_wpn_shotty_870mcs_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_870mcs_camo3",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_870mcs",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotgun_shells",
+        "camoMaterial": "{A}_2"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotgun_shells_red",
+        "camoMaterial": "{A}_3"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.550000011920929,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_870mcs_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_870mcs_camo2",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_acog": {
+   "A": [
+    "mc/mtl_t6_attach_optic_acog_camo1"
+   ],
+   "B": [],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_acog_camo1",
+        "camoMaterial": "{A}_attach"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.4699999988079071,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_an94": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_an94_camo1",
+    "mc/mtl_t6_wpn_ar_an94_camo3"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_an94_camo2",
+    "mc/mtl_t6_wpn_ar_an94_camo4"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_an94_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_an94_camo3",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.46000000834465027,
+       0.5299999713897705,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_an94_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_an94_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       8.0,
+       8.0,
+       0.7699999809265137,
+       0.20000000298023224,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_b23r": {
+   "A": [
+    "mc/mtl_t6_wpn_pistol_b2023r",
+    "mc/mtl_t6_wpn_pistol_b2023r_camo1",
+    "mc/mtl_t6_wpn_pistol_b2023r_camo2"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_pistol_b2023r_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_b2023r",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_b2023r_camo1",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_b2023r_camo2",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.4000000059604645,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_b2023r_camo3",
+        "camoMaterial": "{B}"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_ballista": {
+   "A": [
+    "mc/mtl_t6_wpn_sniper_ballista_camo1",
+    "mc/mtl_t6_wpn_sniper_ballista_scope_camo1"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_sniper_ballista_camo2",
+    "mc/mtl_t6_wpn_sniper_ballista_camo3",
+    "mc/mtl_t6_wpn_sniper_ballista_scope_camo2"
+   ],
+   "source": "hand: receiver/stock/scope tube A; barrel/magazine/bolt cover/scope bell B",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_ballista_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_ballista_scope_camo1",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.27000001072883606,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_ballista_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_ballista_camo3",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_ballista_scope_camo2",
+        "camoMaterial": "{B}_2"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_ballistic_knife": {
+   "A": [
+    "mc/mtl_t6_wpn_ballistic_knife_camo1",
+    "mc/mtl_t6_wpn_knife_base"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ballistic_knife_camo2",
+    "mc/mtl_t6_wpn_knife_base_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ballistic_knife_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_knife_base",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.3499999940395355,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ballistic_knife_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_knife_base_camo2",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_chicom": {
+   "A": [
+    "mc/mtl_t6_wpn_smg_chicom_camo1",
+    "mc/mtl_t6_wpn_smg_chicom_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_smg_chicom_camo2",
+    "mc/mtl_t6_wpn_smg_chicom_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_chicom_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_chicom_camo4",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.6200000047683716,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_chicom_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_chicom_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_crossbow": {
+   "A": [
+    "mc/mtl_t6_wpn_crossbow",
+    "mc/mtl_t6_wpn_crossbow_camo1"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_crossbow_camo2",
+    "mc/mtl_t6_wpn_crossbow_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_crossbow",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_crossbow_camo1",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.25,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_crossbow_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_crossbow_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_dsr50": {
+   "A": [
+    "mc/mtl_t6_wpn_sniper_dsr50",
+    "mc/mtl_t6_wpn_sniper_dsr50_scope"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_sniper_dsr50_camo2",
+    "mc/mtl_t6_wpn_sniper_dsr50_scope_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_dsr50",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_dsr50_scope",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.23999999463558197,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_dsr50_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_dsr50_scope_camo2",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       8.0,
+       8.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_fhj18": {
+   "A": [
+    "mc/mtl_t6_wpn_launch_fhj18",
+    "mc/mtl_t6_wpn_launch_fhj18_camo3",
+    "mc/mtl_t6_wpn_launch_fhj18_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_launch_fhj18_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_fhj18",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_fhj18_camo3",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_fhj18_camo4",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_fhj18_camo2",
+        "camoMaterial": "{B}"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_fiveseven": {
+   "A": [
+    "mc/mtl_t6_wpn_pistol_fiveseven_camo1"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_pistol_fiveseven_camo2",
+    "mc/mtl_t6_wpn_pistol_fiveseven_camo3"
+   ],
+   "source": "hand: frame/grip A, slide B",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_fiveseven_camo1",
+        "camoMaterial": "{A}"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.6800000071525574,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_fiveseven_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_fiveseven_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.7300000190734863,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_fnp45": {
+   "A": [
+    "mc/mtl_t6_wpn_pistol_fnp45",
+    "mc/mtl_t6_wpn_pistol_fnp45_camo3"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_pistol_fnp45_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_fnp45",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_fnp45_camo3",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.3400000035762787,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_fnp45_camo2",
+        "camoMaterial": "{B}"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_hamr": {
+   "A": [
+    "mc/mtl_t6_wpn_lmg_hamr_camo2",
+    "mc/mtl_t6_wpn_lmg_hamr_camo3",
+    "mc/mtl_t6_wpn_lmg_hamr_camo1"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_lmg_hamr_parts",
+    "mc/mtl_t6_wpn_lmg_hamr_camo4",
+    "mc/mtl_t6_wpn_lmg_hamr_strap"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_hamr_camo2",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_hamr_camo3",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_hamr_camo1",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_hamr_parts",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_hamr_camo4",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_hamr_strap",
+        "camoMaterial": "{B}_2"
+       }
+      ],
+      "shaderConsts": [
+       8.0,
+       8.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_hk416": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_hk416",
+    "mc/mtl_t6_wpn_ar_hk416_camo3",
+    "mc/mtl_t6_wpn_ar_hk416_grip"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_hk416_camo2",
+    "mc/mtl_t6_wpn_ar_hk416_grip_camo2",
+    "mc/mtl_t6_wpn_ar_hk416_camo4"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_hk416",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_hk416_camo3",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_hk416_grip",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.28999999165534973,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_hk416_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_hk416_grip_camo2",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_hk416_camo4",
+        "camoMaterial": "{B}_2"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_holo": {
+   "A": [
+    "mc/mtl_t6_attach_optic_holo",
+    "mc/mtl_t6_attach_optic_holo_zmb"
+   ],
+   "B": [
+    "mc/mtl_t6_attach_optic_holo_camo2",
+    "mc/mtl_t6_attach_optic_holo_zmb_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_holo",
+        "camoMaterial": "{A}_attach"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_holo_zmb",
+        "camoMaterial": "{A}_attach_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_holo_camo2",
+        "camoMaterial": "{B}_attach"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_holo_zmb_camo2",
+        "camoMaterial": "{B}_attach_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_hybrid": {
+   "A": [
+    "mc/mtl_t6_attach_optic_combo_camo1"
+   ],
+   "B": [],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_combo_camo1",
+        "camoMaterial": "{A}_attach"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.30000001192092896,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_ir": {
+   "A": [
+    "mc/mtl_t6_attach_optic_dualband_camo1"
+   ],
+   "B": [],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_dualband_camo1",
+        "camoMaterial": "{A}_attach"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.23000000417232513,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_judge": {
+   "A": [
+    "mc/mtl_t6_wpn_pistol_judge",
+    "mc/mtl_t6_wpn_pistol_judge_camo3"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_pistol_judge_camo1",
+    "mc/mtl_t6_wpn_pistol_judge_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_judge",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_judge_camo3",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_judge_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_judge_camo2",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_kard": {
+   "A": [
+    "mc/mtl_t6_wpn_pistol_kard",
+    "mc/mtl_t6_wpn_pistol_kard_camo1"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_pistol_kard_camo2",
+    "mc/mtl_t6_wpn_pistol_kard_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_kard",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_kard_camo1",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.30000001192092896,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_kard_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_pistol_kard_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_knife": {
+   "A": [
+    "mc/mtl_t6_wpn_knife_base"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_knife_base_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_knife_base",
+        "camoMaterial": "{A}"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_knife_base_camo2",
+        "camoMaterial": "{B}"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_ksg": {
+   "A": [
+    "mc/mtl_t6_wpn_shotty_ksg_camo1",
+    "mc/mtl_t6_wpn_shotty_ksg_camo3",
+    "mc/mtl_t6_wpn_shotgun_shells"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_shotty_ksg_camo2",
+    "mc/mtl_t6_wpn_shotty_ksg_camo4"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_ksg_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_ksg_camo3",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotgun_shells",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.3400000035762787,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_ksg_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_ksg_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       5.599999904632568,
+       7.139999866485596,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_lsat": {
+   "A": [
+    "mc/mtl_t6_wpn_lmg_lsat_camo1",
+    "mc/mtl_t6_wpn_lmg_lsat_camo3"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_lmg_lsat_camo2",
+    "mc/mtl_t6_wpn_lmg_lsat_camo4",
+    "mc/mtl_t6_wpn_lmg_lsat_ammo"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_lsat_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_lsat_camo3",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.7099999785423279,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_lsat_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_lsat_camo4",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_lsat_ammo",
+        "camoMaterial": "{B}_2"
+       }
+      ],
+      "shaderConsts": [
+       8.0,
+       8.0,
+       0.0,
+       0.5699999928474426,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_mk48": {
+   "A": [
+    "mc/mtl_t6_wpn_lmg_mk48_camo3",
+    "mc/mtl_t6_wpn_lmg_mk48_camo1",
+    "mc/mtl_t6_wpn_lmg_mk48_camo4",
+    "mc/mtl_t6_wpn_lmg_mk48_ammo_camo2"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_lmg_mk48_camo2",
+    "mc/mtl_t6_wpn_lmg_mk48_camo2_detail",
+    "mc/mtl_t6_wpn_lmg_mk48_ammo_camo1"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_mk48_camo3",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_mk48_camo1",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_mk48_camo4",
+        "camoMaterial": "{A}_2"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_mk48_ammo_camo2",
+        "camoMaterial": "{A}_3"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5299999713897705,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_mk48_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_mk48_camo2_detail",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_mk48_ammo_camo1",
+        "camoMaterial": "{B}_2"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_mms": {
+   "A": [
+    "mc/mtl_t6_attach_optic_mms"
+   ],
+   "B": [],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_mms",
+        "camoMaterial": "{A}_attach"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_mp7": {
+   "A": [
+    "mc/mtl_t6_wpn_smg_mp7_camo3",
+    "mc/mtl_t6_wpn_smg_mp7_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_smg_mp7_camo1",
+    "mc/mtl_t6_wpn_smg_mp7_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_mp7_camo3",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_mp7_camo4",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.33000001311302185,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_mp7_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_mp7_camo2",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_msmc": {
+   "A": [
+    "mc/mtl_t6_wpn_smg_msmc_camo1",
+    "mc/mtl_t6_wpn_smg_msmc_camo3"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_smg_msmc_camo2",
+    "mc/mtl_t6_wpn_smg_msmc_camo4"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_msmc_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_msmc_camo3",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.3700000047683716,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_msmc_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_msmc_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_pdw57": {
+   "A": [
+    "mc/mtl_t6_wpn_smg_pdw57_camo2",
+    "mc/mtl_t6_wpn_smg_pdw57_camo3"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_smg_pdw57_camo1",
+    "mc/mtl_t6_wpn_smg_pdw57_camo4"
+   ],
+   "source": "hand: user asked to swap the copied split",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_pdw57_camo2",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_pdw57_camo3",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.25,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_pdw57_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_pdw57_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_peacekeeper": {
+   "A": [
+    "mc/mtl_t6_wpn_smg_peacekeeper",
+    "mc/mtl_t6_wpn_smg_peacekeeper_camo2",
+    "mc/mtl_t6_attach_tritium_blu_glo",
+    "mc/mtl_t6_attach_bullet"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_smg_peacekeeper_camo3",
+    "mc/mtl_t6_wpn_smg_peacekeeper_camo4"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_peacekeeper",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_peacekeeper_camo2",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_attach_tritium_blu_glo",
+        "camoMaterial": "{A}_2"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_attach_bullet",
+        "camoMaterial": "{A}_3"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_peacekeeper_camo3",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_peacekeeper_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_qbb": {
+   "A": [
+    "mc/mtl_t6_wpn_lmg_type95_camo4",
+    "mc/mtl_t6_wpn_lmg_type95_drum"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_lmg_type95_camo1",
+    "mc/mtl_t6_wpn_lmg_type95_camo2",
+    "mc/mtl_t6_wpn_lmg_type95_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_type95_camo4",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_type95_drum",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_type95_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_type95_camo2",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_lmg_type95_camo3",
+        "camoMaterial": "{B}_2"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_reflex": {
+   "A": [
+    "mc/mtl_t6_attach_optic_reflex_camo1"
+   ],
+   "B": [],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_reflex_camo1",
+        "camoMaterial": "{A}_attach"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.6200000047683716,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_riot_shield": {
+   "A": [
+    "mc/mtl_t6_wpn_shield_nodecal",
+    "mc/mtl_t6_wpn_shield_camo1",
+    "mc/mtl_t6_wpn_shield"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_shield_camo3",
+    "mc/mtl_t6_wpn_shield_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shield_nodecal",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shield_camo1",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shield",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.25,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shield_camo3",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shield_camo2",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_sa58": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_sa58",
+    "mc/mtl_t6_wpn_ar_sa58_camo2"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_sa58_camo3",
+    "mc/mtl_t6_wpn_ar_sa58_camo4"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sa58",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sa58_camo2",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sa58_camo3",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sa58_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_saiga": {
+   "A": [
+    "mc/mtl_t6_wpn_shotty_saiga",
+    "mc/mtl_t6_wpn_shotty_saiga_camo2",
+    "mc/mtl_t6_wpn_shotgun_shells_red"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_shotty_saiga_camo1",
+    "mc/mtl_t6_wpn_shotty_saiga_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_saiga",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_saiga_camo2",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotgun_shells_red",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5799999833106995,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_saiga_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_saiga_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       8.0,
+       8.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_saritch": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_saritch_camo3",
+    "mc/mtl_t6_wpn_ar_saritch_camo2"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_saritch_camo1",
+    "mc/mtl_t6_wpn_ar_saritch"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_saritch_camo3",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_saritch_camo2",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.800000011920929,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_saritch_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_saritch",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_scarh": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_scarh_camo1",
+    "mc/mtl_t6_wpn_ar_scarh_camo2"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_scarh_camo3",
+    "mc/mtl_t6_wpn_ar_scarh_camo4"
+   ],
+   "source": "hand: stock gold split and layer order",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_scarh_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_scarh_camo2",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.3400000035762787,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_scarh_camo3",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_scarh_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_scorpionevo": {
+   "A": [
+    "mc/mtl_t6_wpn_smg_scorpion_camo1",
+    "mc/mtl_t6_wpn_smg_scorpion_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_smg_scorpion_camo2",
+    "mc/mtl_t6_wpn_smg_scorpion_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_scorpion_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_scorpion_camo4",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_scorpion_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_scorpion_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_sig556": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_sig556_camo1",
+    "mc/mtl_t6_wpn_ar_sig556_camo2",
+    "mc/mtl_t6_wpn_ar_sig556_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_sig556_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sig556_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sig556_camo2",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sig556_camo4",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.3400000035762787,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_sig556_camo3",
+        "camoMaterial": "{B}"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_smaw": {
+   "A": [
+    "mc/mtl_t6_wpn_launch_smaw",
+    "mc/mtl_t6_wpn_launch_smaw_camo3",
+    "mc/mtl_t6_wpn_launch_smaw_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_launch_smaw_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_smaw",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_smaw_camo3",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_smaw_camo4",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.41999998688697815,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_smaw_camo2",
+        "camoMaterial": "{B}"
+       }
+      ],
+      "shaderConsts": [
+       6.0,
+       6.0,
+       0.550000011920929,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_specter": {
+   "A": [
+    "mc/mtl_t6_attach_optic_specter",
+    "mc/mtl_t6_attach_optic_specter_camo1"
+   ],
+   "B": [],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_specter",
+        "camoMaterial": "{A}_attach"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_specter_camo1",
+        "camoMaterial": "{A}_attach_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.4399999976158142,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_srm1216": {
+   "A": [
+    "mc/mtl_t6_wpn_shotty_srm1216_camo1",
+    "mc/mtl_t6_wpn_shotty_srm1216_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_shotty_srm1216_camo2",
+    "mc/mtl_t6_wpn_shotty_srm1216_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_srm1216_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_srm1216_camo4",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.3799999952316284,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_srm1216_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_shotty_srm1216_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       0.15000000596046448,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_svu": {
+   "A": [
+    "mc/mtl_t6_wpn_sniper_svu",
+    "mc/mtl_t6_wpn_sniper_svu_scope"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_sniper_svu_camo2",
+    "mc/mtl_t6_wpn_sniper_svu_camo3",
+    "mc/mtl_t6_wpn_sniper_svu_scope_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_svu",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_svu_scope",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.30000001192092896,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_svu_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_svu_camo3",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_svu_scope_camo2",
+        "camoMaterial": "{B}_2"
+       }
+      ],
+      "shaderConsts": [
+       8.0,
+       8.0,
+       1.0,
+       0.15000000596046448,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_targetfinder": {
+   "A": [
+    "mc/mtl_t6_attach_optic_rangefinder_camo1",
+    "mc/mtl_t6_attach_optic_rangefinder_ads"
+   ],
+   "B": [
+    "mc/mtl_t6_attach_optic_rangefinder_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_rangefinder_camo1",
+        "camoMaterial": "{A}_attach"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_rangefinder_ads",
+        "camoMaterial": "{A}_attach_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_attach_optic_rangefinder_camo2",
+        "camoMaterial": "{B}_attach"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_type95": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_type95",
+    "mc/mtl_t6_wpn_ar_type95_camo2"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_type95_camo3",
+    "mc/mtl_t6_wpn_ar_type95_camo1"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_type95",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_type95_camo2",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_type95_camo3",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_type95_camo1",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       6.0,
+       6.0,
+       0.18000000715255737,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_usrpg": {
+   "A": [
+    "mc/mtl_t6_wpn_launch_usrpg",
+    "mc/mtl_t6_wpn_launch_usrpg_camo4"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_launch_usrpg_camo2",
+    "mc/mtl_t6_wpn_launch_usrpg_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_usrpg",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_usrpg_camo4",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_usrpg_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_launch_usrpg_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       0.4000000059604645,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_vector": {
+   "A": [
+    "mc/mtl_t6_wpn_smg_vector_camo2",
+    "mc/mtl_t6_wpn_smg_vector_camo4",
+    "mc/mtl_t6_attach_grip_vector"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_smg_vector_camo1",
+    "mc/mtl_t6_wpn_smg_vector_camo3"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_vector_camo2",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_vector_camo4",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_attach_grip_vector",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_vector_camo1",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_smg_vector_camo3",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_x95l": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_x95l_camo1",
+    "mc/mtl_t6_wpn_ar_x95l_camo2",
+    "mc/mtl_t6_wpn_ar_x95l_cord"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_x95l_camo3",
+    "mc/mtl_t6_wpn_ar_x95l_camo4"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_x95l_camo1",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_x95l_camo2",
+        "camoMaterial": "{A}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_x95l_cord",
+        "camoMaterial": "{A}_2"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.5199999809265137,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_x95l_camo3",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_x95l_camo4",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       10.0,
+       10.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     }
+    ]
+   }
+  },
+  "camo_xm8": {
+   "A": [
+    "mc/mtl_t6_wpn_ar_xm8_camo1"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_ar_xm8",
+    "mc/mtl_t6_wpn_ar_xm8_camo2",
+    "mc/mtl_t6_wpn_ar_xm8_camo3",
+    "mc/mtl_t6_wpn_ar_xm8_detail"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_xm8_camo1",
+        "camoMaterial": "{A}"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.2800000011920929,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_xm8",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_xm8_camo2",
+        "camoMaterial": "{B}_1"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_xm8_camo3",
+        "camoMaterial": "{B}_2"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_ar_xm8_detail",
+        "camoMaterial": "{B}_3"
+       }
+      ],
+      "shaderConsts": [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  },
+  "camo_xpr50": {
+   "A": [
+    "mc/mtl_t6_wpn_sniper_xpr50",
+    "mc/mtl_t6_wpn_sniper_xpr50_scope"
+   ],
+   "B": [
+    "mc/mtl_t6_wpn_sniper_xpr50_camo2",
+    "mc/mtl_t6_wpn_sniper_xpr50_scope_camo2"
+   ],
+   "source": "auto: copied from a stock two-layer camo of this gun",
+   "entry": {
+    "materials": [
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_xpr50",
+        "camoMaterial": "{A}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_xpr50_scope",
+        "camoMaterial": "{A}_1"
+       }
+      ],
+      "shaderConsts": [
+       3.0,
+       3.0,
+       0.4699999988079071,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": true
+     },
+     {
+      "materialOverrides": [
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_xpr50_camo2",
+        "camoMaterial": "{B}"
+       },
+       {
+        "baseMaterial": "mc/mtl_t6_wpn_sniper_xpr50_scope_camo2",
+        "camoMaterial": "{B}_1"
+       }
+      ],
+      "shaderConsts": [
+       7.0,
+       7.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "useColorMap": false,
+      "useNormalMap": true,
+      "useSpecularMap": false
+     }
+    ]
+   }
+  }
+ }
+}

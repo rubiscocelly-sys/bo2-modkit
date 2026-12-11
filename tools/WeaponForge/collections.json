@@ -1,0 +1,91 @@
+{
+  "mp_mw3_rifles": {
+    "label": "MW3 步枪合集",
+    "children": [
+      "mp_acr_mw3",
+      "mp_m4_mw3",
+      "mp_ak47_mw3",
+      "mp_g36c_mw3",
+      "mp_cm901_mw3",
+      "mp_fad_mw3",
+      "mp_m16_mw3",
+      "mp_scar_mw3",
+      "mp_type95_mw3",
+      "mp_mk14_mw3"
+    ]
+  },
+  "mp_mw3_smgs": {
+    "label": "MW3 冲锋枪合集",
+    "children": [
+      "mp_mp7_mw3",
+      "mp_mp5_mw3",
+      "mp_ump45_mw3",
+      "mp_pm9_mw3",
+      "mp_p90_mw3",
+      "mp_pp90m1_mw3"
+    ]
+  },
+  "mp_mw3_lmgs": {
+    "label": "MW3 轻机枪合集",
+    "children": [
+      "mp_m60_mw3",
+      "mp_mg36_mw3",
+      "mp_mk46_mw3",
+      "mp_pecheneg_mw3",
+      "mp_sa80_mw3"
+    ]
+  },
+  "mp_mw3_snipers": {
+    "label": "MW3 狙击枪合集",
+    "children": [
+      "mp_as50_mw3",
+      "mp_barrett_mw3",
+      "mp_dragunov_mw3",
+      "mp_l96a1_mw3",
+      "mp_msr_mw3",
+      "mp_rsass_mw3"
+    ]
+  },
+  "mp_mw3_shotguns": {
+    "label": "MW3 霰弹枪合集",
+    "children": [
+      "mp_1887_mw3",
+      "mp_aa12_mw3",
+      "mp_ksg_mw3",
+      "mp_spas12_mw3",
+      "mp_striker_mw3",
+      "mp_usas12_mw3"
+    ]
+  },
+  "mp_mw3_mpistols": {
+    "label": "MW3 自动手枪合集",
+    "children": [
+      "mp_fmg9_mw3",
+      "mp_g18_mw3",
+      "mp_mp9_mw3",
+      "mp_skorpion_mw3"
+    ]
+  },
+  "mp_mw3_pistols": {
+    "label": "MW3 手枪合集",
+    "children": [
+      "mp_44magnum_mw3",
+      "mp_deserteagle_mw3",
+      "mp_fnfiveseven_mw3",
+      "mp_mp412_mw3",
+      "mp_p99_mw3",
+      "mp_usp45_mw3"
+    ]
+  },
+  "mp_mw3_launchers": {
+    "label": "MW3 发射器合集",
+    "children": [
+      "mp_m320_mw3",
+      "mp_smaw_mw3",
+      "mp_rpg_mw3",
+      "mp_javelin_mw3",
+      "mp_stinger_mw3",
+      "mp_xm25_mw3"
+    ]
+  }
+}

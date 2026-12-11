@@ -1,0 +1,46 @@
+"""sounds.GUNS['pp90m1'] config: MW3 PP90M1 (iw5_pp90m1_mp) sound bank + notetrack mapping."""
+
+GUNS = {}
+
+GUNS['pp90m1'] = dict(
+    bank='mpl_pp90m1_mw3.all',
+    aliases={
+        'wpn_pp90m1_mw3_fire_plr': ('wpn_mp7_fire_plr', r'weapons\pp90\weap_pp90_slst_1.wav',
+                                    '', (0.95, 1.05)),
+        'wpn_pp90m1_mw3_fire_npc': ('wpn_mp7_fire_npc', r'weapons\pp90\weap_pp90_slst_1.wav',
+                                    'wpn_mp7_fire_npc_dist', (0.95, 1.05)),
+        'wpn_pp90m1_mw3_sil_fire_plr': ('wpn_mp7_silencer_fire_plr',
+                                        r'weapons\mp5\weap_mp5_silencer_slst_2d.wav', '', (0.80, 0.90)),
+        'wpn_pp90m1_mw3_sil_fire_npc': ('wpn_mp7_silencer_fire_npc',
+                                        r'weapons\mp5\weap_mp5_silencer_slmn_2d.wav', '', (0.80, 0.90)),
+        'wpn_pp90m1_mw3_dryfire_plr': ('wpn_mp7_dryfire_plr', r'weapons\weap_dryfire_pistol.wav',
+                                       '', (1.00, 1.00)),
+        'wpn_pp90m1_mw3_dryfire_npc': ('wpn_hk416_dryfire_npc', r'weapons\weap_dryfire_pistol.wav',
+                                       '', (0.95, 0.95)),
+        'fly_pp90m1mw3_clift': ('fly_mp7_start', r'foley\wpfoly_pp90m1_reload_lift_v1.wav', '', (1, 1)),
+        'fly_pp90m1mw3_clipout': ('fly_mp7_mag_out', r'foley\wpfoly_pp90m1_reload_clipout_v1.wav', '', (1, 1)),
+        'fly_pp90m1mw3_clipin': ('fly_mp7_mag_in', r'foley\wpfoly_pp90m1_reload_clipin_v1a.wav', '', (1, 1)),
+        'fly_pp90m1mw3_clipin_b': ('fly_mp7_mag_in', r'foley\wpfoly_pp90m1_reload_clipin_v1b.wav', '', (1, 1)),
+        'fly_pp90m1mw3_chamber': ('fly_mp7_charge', r'foley\wpfoly_pp90m1_reload_chamber_v1.wav', '', (1, 1)),
+    },
+    weapon={'fireSound': 'wpn_pp90m1_mw3_fire_npc',
+            'fireSoundPlayer': 'wpn_pp90m1_mw3_fire_plr',
+            'emptyFireSound': 'wpn_pp90m1_mw3_dryfire_npc',
+            'emptyFireSoundPlayer': 'wpn_pp90m1_mw3_dryfire_plr'},
+    silencer={'fireSound': 'wpn_pp90m1_mw3_sil_fire_npc',
+              'fireSoundPlayer': 'wpn_pp90m1_mw3_sil_fire_plr'},
+    notes={
+        'weap_pp90m1_clift_plr': ['sndnt#fly_pp90m1mw3_clift'],
+        'weap_pp2000_lift_plr': ['sndnt#fly_pp90m1mw3_clift'],
+        'weap_pp90m1_clipout_plr': ['sndnt#fly_pp90m1mw3_clipout', 'rmbnt#reload_large'],
+        'weap_pp90m1_clipin_plr': ['sndnt#fly_pp90m1mw3_clipin', 'rmbnt#reload_large'],
+        'weap_pp90m1_clipin_b_plr': ['sndnt#fly_pp90m1mw3_clipin_b', 'rmbnt#reload_small'],
+        'weap_pp90m1_chamber_plr': ['sndnt#fly_pp90m1mw3_chamber', 'rmbnt#reload_medium'],
+        'weap_hybrid_scope_lift_plr': [],
+        'weap_hybrid_scope_on_plr': [],
+        'weap_hybrid_scope_off_plr': [],
+        'melee_knife_stab': [],
+        'viewmodel_small': [],
+        'viewmodel_medium': [],
+    },
+)

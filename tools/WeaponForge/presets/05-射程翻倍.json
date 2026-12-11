@@ -1,0 +1,4 @@
+{ "name": "射程翻倍", "description": "所有枪械各段伤害衰减距离 ×2（伤害不变，只是衰减得更晚）。", "rules": [
+ {"scope":"guns","key":"maxDamageRange","op":"mul","value":"2"}, {"scope":"guns","key":"damageRange2","op":"mul","value":"2"},
+ {"scope":"guns","key":"damageRange3","op":"mul","value":"2"}, {"scope":"guns","key":"damageRange4","op":"mul","value":"2"},
+ {"scope":"guns","key":"damageRange5","op":"mul","value":"2"}, {"scope":"guns","key":"minDamageRange","op":"mul","value":"2"} ] }

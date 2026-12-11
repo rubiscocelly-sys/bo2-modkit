@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "task": "G",
+    "r4047_binary": "<BO2_GAME>\\bin4047\\plutonium-bootstrapper-win32.exe",
+    "r5369_binary": "%LOCALAPPDATA%\\Plutonium\\bin\\plutonium-bootstrapper-win32.exe",
+    "stock_binary": "<BO2_GAME>\\games\\t6mp.exe",
+    "stock_t6mp_sha256": "770318175f0161aa7a1ff0f9a5530336836a99e72900d7608a63973e56004adf",
+    "static_analysis_date": "2026-12-04",
+    "runtime_verification_date": "2026-12-05",
+    "protected_binary_note": "Plutonium bootstrapper is protected/obfuscated; part of its patch installation and pool-reallocation call sites are not statically readable and must be verified via runtime console commands (listassetpool) or dry-run read-only checks."
+  },
+  "weapon_index_limit": {
+    "stock": 256,
+    "r4047": 256,
+    "r5369": 256,
+    "evidence": [
+      "Readable sections of r5369 plutonium-bootstrapper-win32.exe have 0 references to bg_weaponVariantDefs (0x0324CD88), bg_weaponHashTable (0x0324D188), BG_SetupWeaponIndex (0x00955D60), SaveRegisteredWeapons (0x005B7F30, cmp edx, 0x100 at 0x005B7F7B), CS_WEAPONS (0x092A..0x0A29), or g_weaponRegisteredFlags (0x021EA230).",
+      "r5369 T6 hook 0x12bfdc80 reads bg_lastParsedWeaponIndex (0x12658cb4 -> t6mp 0x0324d990 / t6zm 0x0321d800 via thunk 0x129a8480) and explicitly masks the weapon index to 8 bits: movzx ecx, byte ptr [ebp+8] (0x12bfdc8a) and movzx eax, dl (0x12bfdc9a).",
+      "r5369 0x12b048e0..0x12b0491c hooks CG_ReadWeaponBitmask (0x129a2880 -> t6mp 0x004da8aa / t6zm 0x0066539a) with a 256-byte copy (push 0x100 at 0x12b048e7; mov byte ptr [esi+0xff], 0 at 0x12b048f8).",
+      "String 'BG_SetupWeaponVariantDef: too many weapons loaded' (0x1275bbb0 -> 0x12bd9820 cmp dword ptr [eax], 0xff) targets T5 (0x124bcf20 -> t5sp 0xbe1fb0 / t5mp 0xc86260 via 0x12ab9220, T5 Com_Error [0x12496afc]), NOT T6.",
+      "Runtime monitor on r5369 LAN (2026-12-05) recorded weapons=243/256 via [0x0324D990]+1."
+    ],
+    "verified": "static (2026-12-04) + runtime monitor consistent (2026-12-05)",
+    "confidence": "high"
+  },
+  "clip_table": {
+    "stock": 256,
+    "r4047": "256 (4096 with PoolExpand faultrep.dll weaptables)",
+    "r5369": "256 (4096 with r5369 poolexpand_wt.dll)",
+    "evidence": [
+      "Stock t6mp.exe 0x0324A958[256] (counter 0x0324A150) written without bounds check by 0x00486710 (0x004867B5) and 0x00525260 (0x005252E0/340/3A0).",
+      "Readable sections of r5369 plutonium-bootstrapper-win32.exe have 0 references to 0x0324A958, 0x0324A150, 0x00486710, 0x00525260, 0x006E0CA0, 0x006BF980, or t6zm equivalents.",
+      "String 'BG_AddAmmoClip: Too many weapons' (0x12741484 -> 0x12abdac0 <- 0x12abdae0) targets T5 (0x12496afc Com_Error, 0x12496c84 -> t5sp 0x76b2c0 / t5mp 0x7c2420).",
+      "String 'BG_SetAmmoInClip: Too many weapons' (0x12745094 -> 0x12b03b80) calls T6 Com_Error [0x12622218] (0x1299f810 -> t6mp 0x58fc30 / t6zm 0x6013a0); t6mp.exe sub_6d88a0 scans 15 playerState_t heldWeapons slots (cmp ecx, 0xf at 0x6d88c8) and writes *(int*)0 = edx at 0x6d88de on miss — unrelated to 0x0324A958[256].",
+      "Runtime verification (2026-12-05, r5369 LAN): loading large weapon pack without patch crashed at 0x00624D5F (sub_624d20); crash dump .text verified all 27 table refs + 16 counter refs untouched; with poolexpand_wt.dll (43/43 verified & relocated), match loaded cleanly with clip=317/4096."
+    ],
+    "verified": "in-game verified (2026-12-05, r5369 LAN)",
+    "confidence": "high"
+  },
+  "ammo_table": {
+    "stock": 256,
+    "r4047": "256 (4096 with PoolExpand faultrep.dll weaptables)",
+    "r5369": "256 (4096 with r5369 poolexpand_wt.dll)",
+    "evidence": [
+      "Stock t6mp.exe 0x0324A558[256] (counter 0x0324A154) written without bounds check by 0x005E8D20 and 0x00488820.",
+      "Readable sections of r5369 plutonium-bootstrapper-win32.exe have 0 references to 0x0324A558, 0x0324A154, 0x005E8D20, 0x00488820, 0x006E0CA0, or 0x006BF980.",
+      "Runtime verification (2026-12-05, r5369 LAN): all 8 table refs + 7 counter refs matched stock bytes at runtime; poolexpand_wt.dll recorded ammo=211/4096."
+    ],
+    "verified": "in-game verified (2026-12-05, r5369 LAN)",
+    "confidence": "high"
+  },
+  "sharedammocap_table": {
+    "stock": 256,
+    "r4047": "256 (4096 with PoolExpand faultrep.dll weaptables)",
+    "r5369": "256 (4096 with r5369 poolexpand_wt.dll)",
+    "evidence": [
+      "Stock t6mp.exe 0x0324A158[256] (counter 0x0324AD58) written without bounds check by 0x00624D20 (inc dword ptr [0x324ad58] at 0x00624D7C).",
+      "Readable sections of r5369 plutonium-bootstrapper-win32.exe have 0 references to 0x0324A158, 0x0324AD58, 0x00624D20, 0x006E0CA0, or 0x006BF980.",
+      "Runtime verification (2026-12-05, r5369 LAN): unpatched overflow from 0x0324A958[256] stomped 0x0324AD58 causing crash at 0x00624D5F; with poolexpand_wt.dll (9 table refs + 4 counter refs relocated), sharedcap=18/4096."
+    ],
+    "verified": "in-game verified (2026-12-05, r5369 LAN)",
+    "confidence": "high"
+  },
+  "weapon_asset_pool": {
+    "pool_index": 25,
+    "stock": 256,
+    "r4047": 512,
+    "r5369": 512,
+    "evidence": [
+      "Stock t6mp.exe g_poolSize[25] (0x00D4AFD0 + 25*4 = 0x00D4B034) = 256 (0x100).",
+      "r4047 bootstrapper 0x139972f0..0x1399732a writes g_poolSize[25] = 0x200 (512).",
+      "r5369 bootstrapper implements reallocate_pool(assetType, newSize) at 0x12ae4ae0 (call sites in protected code); runtime 'listassetpool' on r5369 (2026-12-05) confirmed weapon = 512."
+    ],
+    "verified": "in-game verified via listassetpool (2026-12-05, r5369 LAN)",
+    "confidence": "high"
+  },
+  "t6_playerstate_clip_crash_fix": {
+    "r4047": "unpatched (stock t6mp.exe 0x006d88de writes *(int*)0 = edx when weapon not in heldWeapons[15])",
+    "r5369": "Com_Error(1, \"BG_SetAmmoInClip: Too many weapons\") at 0x12b03b80",
+    "evidence": [
+      "t6mp.exe sub_6d88a0 (0x6d88a0..0x6d88f0) scans 15 slots (cmp ecx, 0xf at 0x6d88c8) at ps+0x248 and executes xor eax, eax; mov [eax], edx at 0x6d88d1..0x6d88de on miss.",
+      "r5369 bootstrapper 0x12b03b80 pushes 0x12745094 ('BG_SetAmmoInClip: Too many weapons') and 1, calling T6 Com_Error [0x12622218] (0x1299f810 -> t6mp 0x58fc30 / t6zm 0x6013a0). Exact hook injection offset is in protected code (evidence missing)."
+    ],
+    "verified": "static only (2026-12-04); exact hook injection site evidence missing",
+    "confidence": "high for function semantics; hook site opaque"
+  },
+  "other_pools": {
+    "weaponvariant": {
+      "pool_index": 27,
+      "stock": 0,
+      "r4047": 0,
+      "r5369": 0,
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[27] (0x00D4AFD0 + 27*4) = 0; pool_ptr = 0x00000000 (unused in T6; variants live in pool[25] weapon)."
+      ],
+      "verified": "static (2026-12-04)",
+      "confidence": "high"
+    },
+    "attachment": {
+      "pool_index": 29,
+      "stock": 128,
+      "r4047": 256,
+      "r5369": "evidence missing (not recorded from runtime listassetpool; call sites in protected code)",
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[29] = 128 (0x80).",
+        "r4047 bootstrapper 0x1399734a..0x1399737e writes g_poolSize[29] = 0x100 (256)."
+      ],
+      "verified": "static for stock & r4047; evidence missing for r5369",
+      "confidence": "high for stock & r4047; missing for r5369"
+    },
+    "attachmentunique": {
+      "pool_index": 30,
+      "stock": 2048,
+      "r4047": 2048,
+      "r5369": 2048,
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[30] = 2048 (0x800) at 0x00D4B048; not modified in r4047 0x13997250.",
+        "Runtime 'listassetpool' on r5369 (2026-12-05) confirmed attachmentunique = 2048."
+      ],
+      "verified": "in-game verified via listassetpool (2026-12-05)",
+      "confidence": "high"
+    },
+    "weaponcamo": {
+      "pool_index": 31,
+      "stock": 128,
+      "r4047": 256,
+      "r5369": "evidence missing (not recorded from runtime listassetpool; call sites in protected code)",
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[31] = 128 (0x80).",
+        "r4047 bootstrapper 0x13997320..0x13997354 writes g_poolSize[31] = 0x100 (256)."
+      ],
+      "verified": "static for stock & r4047; evidence missing for r5369",
+      "confidence": "high for stock & r4047; missing for r5369"
+    },
+    "xmodel": {
+      "pool_index": 5,
+      "stock": 1400,
+      "r4047": 2800,
+      "r5369": 2800,
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[5] = 1400 (0x578).",
+        "r4047 bootstrapper 0x13997374..0x139973ab writes g_poolSize[5] = 0xaf0 (2800).",
+        "Runtime 'listassetpool' on r5369 (2026-12-05) confirmed xmodel = 2800."
+      ],
+      "verified": "in-game verified via listassetpool (2026-12-05)",
+      "confidence": "high"
+    },
+    "xanim": {
+      "pool_index": 4,
+      "stock": 5200,
+      "r4047": 10400,
+      "r5369": 10400,
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[4] = 5200 (0x1450).",
+        "r4047 bootstrapper 0x13997296..0x139972cd writes g_poolSize[4] = 0x28a0 (10400).",
+        "Runtime plugin check (2026-12-04) and 'listassetpool' on r5369 (2026-12-05) confirmed xanim = 10400."
+      ],
+      "verified": "in-game verified (2026-12-04/05)",
+      "confidence": "high"
+    },
+    "image": {
+      "pool_index": 8,
+      "stock": 5376,
+      "r4047": "5376 (10752 with PoolExpand faultrep.dll)",
+      "r5369": 10752,
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[8] = 5376 (0x1500); not modified in r4047 0x13997250.",
+        "r5369 resolves image getters 0x4dec10 (0x126586e4) and 0x5f2390 (0x126586e8).",
+        "Runtime 'listassetpool' on r5369 (2026-12-05) confirmed image = 10752."
+      ],
+      "verified": "in-game verified via listassetpool (2026-12-05)",
+      "confidence": "high"
+    },
+    "material": {
+      "pool_index": 6,
+      "stock": 4992,
+      "r4047": "9984 in pool[6] (0x13997408), but g_materialTable 0x035A9380[4992] not relocated without PoolExpand faultrep.dll",
+      "r5369": "9984 (g_materialTable relocated per r4891)",
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[6] = 4992 (0x1380).",
+        "r4047 bootstrapper 0x139973d9..0x13997408 writes g_poolSize[6] = 0x2700 (9984).",
+        "r5369 resolves g_materialTable at 0x129a4be0 -> 0x12658498 (used at 0x12b252b3).",
+        "Runtime 'listassetpool' on r5369 (2026-12-05) confirmed material = 9984."
+      ],
+      "verified": "in-game verified via listassetpool (2026-12-05)",
+      "confidence": "high"
+    },
+    "localize": {
+      "pool_index": 24,
+      "stock": 14336,
+      "r4047": 28672,
+      "r5369": 28672,
+      "evidence": [
+        "Stock t6mp.exe g_poolSize[24] = 14336 (0x3800).",
+        "r4047 bootstrapper 0x139973db writes g_poolSize[24] = 0x7000 (28672).",
+        "Runtime 'listassetpool' on r5369 (2026-12-05) confirmed localize = 28672."
+      ],
+      "verified": "in-game verified via listassetpool (2026-12-05)",
+      "confidence": "high"
+    },
+    "xasset_entry_pool": {
+      "stock": 38400,
+      "r4047": "38400 (65536 with PoolExpand faultrep.dll)",
+      "r5369": "relocated with 76,800 u16 hash buckets (max <= 65535 due to u16 links; exact numeric capacity evidence missing)",
+      "evidence": [
+        "r5369 listassetpool (0x12ae4064..0x12ae417e) scans relocated db_hashTable 0x124bd0f8..0x124e28f8 (0x25800 B = 76800 uint16_t buckets) and indexes relocated g_assetEntryPool at 0x124e28f8 with 16-byte stride and uint16_t nextHash/nextOverride (+0xA/+0xC).",
+        "Large mod pack loaded on r5369 without XASSET_ENTRY_POOL_SIZE error (2026-12-05); exact numeric cap was not logged."
+      ],
+      "verified": "relocation static (2026-12-04) + large pack load verified (2026-12-05); exact numeric cap evidence missing",
+      "confidence": "high for relocation & <=65535 bound; exact cap missing"
+    }
+  },
+  "runtime_commands": [
+    {
+      "command": "listassetpool",
+      "purpose": "Print all 60 T6 asset pool indices, names, and real runtime capacities from g_poolSize[0..59] without sv_cheats (registered via non-cheat 0x12aeda40 -> 0x12ae3a90).",
+      "expected_output": "listassetpool <poolnumber>: lists all the assets in the specified pool\n0 xmodelpieces <cap>\n1 physpreset <cap>\n...\n25 weapon <cap>\n...\n30 attachmentunique <cap>\n...\n59 zbarrier <cap> (also logged to storage\\t6\\main\\console_mp.log)."
+    },
+    {
+      "command": "listassetpool <poolnumber>",
+      "purpose": "List all loaded assets and print exact live count, max capacity, and byte size for a numeric pool index (4=xanim, 5=xmodel, 6=material, 8=image, 24=localize, 25=weapon, 29=attachment, 30=attachmentunique, 31=weaponcamo, 33=fx, 48=scriptparsetree). Must be numeric (clamped 0..59), no cheats needed.",
+      "expected_output": "Listing assets in <pool> pool.\nAsset: <name> FF: <zone> Prio: <prio> [| overridden]\n...\nTotal of <used> assets in <pool> pool, max <capacity>, size <bytes>"
+    },
+    {
+      "command": "meminfo",
+      "purpose": "Display hunk allocation watermarks and process RAM / peak RAM usage (registered via non-cheat 0x12aeda40 -> 0x12c26ec0).",
+      "expected_output": "high temp: 0x<hex>\nhigh perm: ...\nlow temp: 0x<hex>\nlow perm: 0x<hex>\ntotal: 0x<hex>\nram: <MB> MB\npeak ram: <MB> MB\npeak nt ram: <MB> MB"
+    },
+    {
+      "command": "dvardump",
+      "purpose": "Dump all registered dvars and current values to log channel 8 / console_mp.log without cheats (registered via non-cheat 0x12aeda40 -> 0x12c0d3f0).",
+      "expected_output": "      <dvar_name> \"<value>\"\n...\n<N> total dvars"
+    },
+    {
+      "command": "set dump_assets 1",
+      "purpose": "Non-cheat dvar (0x12ae41e0, flags=0) enabled before loading a map/mod to dump loaded weapon/attachmentunique assets (via 0x12bfe340) to disk for offline counting; set back to 0 afterwards.",
+      "expected_output": "Writes loaded weapon files to storage\\t6\\dump\\<zone>\\weapons\\mp\\<weapon> (and attachmentunique files) during fastfile load."
+    }
+  ]
+}

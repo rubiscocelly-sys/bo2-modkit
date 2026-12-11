@@ -1,0 +1,3 @@
+LIBRARY poolexpand_wt
+EXPORTS
+    on_initialize

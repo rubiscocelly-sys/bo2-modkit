@@ -1,0 +1,55 @@
+# Local machine configuration and secrets
+config.local.json
+tools/config.local.json
+aes_key*
+*.pem
+*.key
+
+# Python bytecode, virtualenvs, logs, backups
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.log
+*.bak*
+
+# Build outputs, compiled binaries, and game assets
+build/
+dist/
+out/
+obj/
+*.dll
+*.exe
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.ff
+*.iwd
+*.ipak
+*.dds
+*.iwi
+*.xmodel_bin
+*.xanim_bin
+*.sabs
+*.sabl
+*.pak
+*.ucas
+*.utoc
+
+# Local working dumps and vanilla/reference extractions
+/work/
+/vanilla/
+/ref/
+/dumps/
+vanilla/
+dumps/
+tools/MW3Port/ref/*
+!tools/MW3Port/ref/README.txt
+
+# Exporter marker & OS metadata
+.bo2_export
+.DS_Store
+Thumbs.db

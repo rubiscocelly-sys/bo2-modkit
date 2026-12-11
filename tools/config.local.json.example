@@ -1,0 +1,18 @@
+{
+  "game": "<PATH_TO_BO2_INSTALL>",
+  "r5369": "%LOCALAPPDATA%\\Plutonium",
+  "oat": "<PATH_TO_OPENASSETTOOLS_0.34.0>",
+  "oat_341": "<PATH_TO_OPENASSETTOOLS_0.34.1>",
+  "gsc_tool": "<PATH_TO_GSC_TOOL_EXE>",
+  "graywolf": "<PATH_TO_GRAYWOLF_DIR>",
+  "blender": "<PATH_TO_BLENDER_EXE>",
+  "sevenz": "%ProgramFiles%\\7-Zip",
+  "kuna": "",
+  "material": "",
+  "iw5": "",
+  "mw3_game": "",
+  "snow_paks": "",
+  "helper_dir": "",
+  "clean_pack": "",
+  "rea_proj": ""
+}

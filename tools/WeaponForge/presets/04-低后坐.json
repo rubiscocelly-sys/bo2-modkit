@@ -1,0 +1,5 @@
+{ "name": "低后坐（后坐减半）", "description": "所有枪械开镜与腰射的垂直/水平后坐减半。", "rules": [
+ {"scope":"guns","key":"adsViewKickPitchMin","op":"mul","value":"0.5"}, {"scope":"guns","key":"adsViewKickPitchMax","op":"mul","value":"0.5"},
+ {"scope":"guns","key":"adsViewKickYawMin","op":"mul","value":"0.5"}, {"scope":"guns","key":"adsViewKickYawMax","op":"mul","value":"0.5"},
+ {"scope":"guns","key":"hipViewKickPitchMin","op":"mul","value":"0.5"}, {"scope":"guns","key":"hipViewKickPitchMax","op":"mul","value":"0.5"},
+ {"scope":"guns","key":"hipViewKickYawMin","op":"mul","value":"0.5"}, {"scope":"guns","key":"hipViewKickYawMax","op":"mul","value":"0.5"} ] }

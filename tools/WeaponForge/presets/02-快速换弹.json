@@ -1,0 +1,4 @@
+{ "name": "快速换弹（时间减半）", "description": "所有枪械的战术/空仓/快速换弹时间及入匣时间点减半。", "rules": [
+ {"scope":"guns","key":"reloadTime","op":"mul","value":"0.5"}, {"scope":"guns","key":"reloadEmptyTime","op":"mul","value":"0.5"},
+ {"scope":"guns","key":"reloadAddTime","op":"mul","value":"0.5"}, {"scope":"guns","key":"reloadQuickTime","op":"mul","value":"0.5"},
+ {"scope":"guns","key":"reloadQuickEmptyTime","op":"mul","value":"0.5"} ] }

@@ -1,0 +1,3 @@
+LIBRARY cardmon
+EXPORTS
+    on_initialize

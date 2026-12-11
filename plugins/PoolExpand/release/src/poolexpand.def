@@ -1,0 +1,3 @@
+LIBRARY poolexpand
+EXPORTS
+    on_initialize

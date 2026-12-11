@@ -1,0 +1,3 @@
+{ "name": "大弹匣 + 双倍备弹", "description": "所有枪械弹匣容量 ×2，最大备弹和初始备弹 ×2。", "rules": [
+ {"scope":"guns","key":"clipSize","op":"mul","value":"2"}, {"scope":"guns","key":"maxAmmo","op":"mul","value":"2"},
+ {"scope":"guns","key":"startAmmo","op":"mul","value":"2"} ] }

@@ -1,0 +1,5 @@
+>game,T6
+>name,mod
+
+script,clientscripts/mp/_load.csc
+script,clientscripts/mp/_callbacks.csc

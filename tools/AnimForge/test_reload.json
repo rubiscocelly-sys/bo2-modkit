@@ -1,0 +1,19 @@
+{
+  "xanims": [
+    "viewmodel_m16x_hk416_reload",
+    "viewmodel_m16x_hk416_reload_empty"
+  ],
+  "weapons": {
+    "hk416_mp": {
+      "reloadAnim": "viewmodel_m16x_hk416_reload",
+      "reloadEmptyAnim": "viewmodel_m16x_hk416_reload_empty",
+      "reloadTime": "2.5",
+      "reloadQuickTime": "2.5",
+      "reloadAddTime": "1.3",
+      "reloadEmptyTime": "2.667",
+      "reloadQuickEmptyTime": "2.667",
+      "reloadEmptyAddTime": "1.367"
+    }
+  },
+  "xanim_dir": "work/packs/m16_hk416/raw/xanim"
+}
